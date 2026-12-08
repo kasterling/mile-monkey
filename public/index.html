@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mile Monkey LLC — OTR Road Atlas, Business KPIs &amp; Trip Planner</title>
+  <meta name="description" content="AI-driven OTR business KPIs, FMCSA HOS &amp; Reefer trip planning, and live interactive family road map and vlog for Mile Monkey LLC (Prime Inc. Reefer Division)." />
+  <link rel="manifest" href="/manifest.webmanifest" />
+  <link rel="icon" type="image/jpeg" href="/images/mile_monkey_emblem.jpg" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,600;9..144,700&family=JetBrains+Mono:wght@500;700&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/vendor/leaflet/leaflet.css" />
+  <link rel="stylesheet" href="/css/tokens.css" />
+  <link rel="stylesheet" href="/css/app.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a class="brand-lockup" href="#map" id="brand-home-link">
+        <img src="/images/mile_monkey_emblem.jpg" alt="Mile Monkey LLC emblem" class="brand-emblem" />
+        <div class="brand-text">
+          <span class="brand-title">Mile Monkey LLC</span>
+          <span class="brand-sub" id="brand-division-label">Prime Inc. · Reefer Division</span>
+        </div>
+      </a>
+
+      <nav class="primary-nav" id="primary-nav" aria-label="Main navigation">
+        <button type="button" class="nav-tab is-active" id="nav-tab-map" data-view="map">Road Map &amp; Vlog</button>
+        <button type="button" class="nav-tab" id="nav-tab-kpis" data-view="kpis">Business KPIs</button>
+        <button type="button" class="nav-tab" id="nav-tab-planner" data-view="planner">Trip Planner</button>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" class="btn btn-sm" id="btn-share-family" title="Copy public Family &amp; Friends link">Share Family Link</button>
+        <button type="button" class="btn btn-sm btn-amber" id="btn-mode-toggle">Family View</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="app-main">
+    <div class="page-hero">
+      <div>
+        <p class="hero-eyebrow" id="hero-eyebrow">LIVE OTR ROAD JOURNAL · UNIT #663122 &amp; MILES</p>
+        <h1 class="page-h1" id="page-main-h1">Cross-Country Road Atlas &amp; Family Vlog</h1>
+        <p class="hero-subtitle" id="hero-subtitle">Follow real-time check-ins, active reefer lanes, and road-trip postcards from across America.</p>
+      </div>
+      <div class="hero-right-actions" id="hero-right-actions"></div>
+    </div>
+
+    <!-- VIEW 1: MAP & VLOG -->
+    <section id="view-map" aria-label="Road Map and Family Vlog"></section>
+
+    <!-- VIEW 2: BUSINESS KPIs -->
+    <section id="view-kpis" class="hidden" aria-label="Mile Monkey LLC Business KPIs"></section>
+
+    <!-- VIEW 3: TRIP PLANNER -->
+    <section id="view-planner" class="hidden" aria-label="FMCSA HOS and Reefer Trip Planner"></section>
+  </main>
+
+  <footer class="site-footer">
+    <div>
+      <strong>Mile Monkey LLC</strong> · Long-Haul OTR Trucking · Prime Inc. Reefer Division
+    </div>
+    <div id="footer-ai-badge">AI Engine: Checking...</div>
+  </footer>
+
+  <!-- Dynamic Modal Container -->
+  <div id="modal-root" class="modal-backdrop hidden" role="dialog" aria-modal="true">
+    <div class="modal-dialog" id="modal-dialog-content"></div>
+  </div>
+
+  <!-- Toast Container -->
+  <div id="toast-stack" class="toast-stack" aria-live="polite"></div>
+
+  <!-- Shared Datalist for US Freight Hubs & Prime Terminals -->
+  <datalist id="us-hubs-datalist"></datalist>
+
+  <script src="/vendor/leaflet/leaflet.js"></script>
+  <script type="module" src="/js/app.js"></script>
+</body>
+</html>

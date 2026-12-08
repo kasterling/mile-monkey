@@ -1,0 +1,19 @@
+services:
+  - type: web
+    name: mile-monkey
+    runtime: node
+    plan: free
+    buildCommand: npm ci --omit=dev
+    startCommand: npm start
+    healthCheckPath: /api/health
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: DATA_DIR
+        value: /tmp/mile-monkey-data
+      - key: OWNER_PASSCODE
+        value: ""
+      - key: GEMINI_API_KEY
+        value: ""
+      - key: OPENAI_API_KEY
+        value: ""

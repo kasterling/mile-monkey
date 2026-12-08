@@ -1,0 +1,16 @@
+{
+  "name": "Mile Monkey LLC",
+  "short_name": "Mile Monkey",
+  "description": "OTR Trucking KPIs, FMCSA HOS & Reefer Trip Planner, and Family & Friends Interactive Road Map & Vlog.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#F6F1E7",
+  "theme_color": "#1D4B3B",
+  "icons": [
+    {
+      "src": "/images/mile_monkey_emblem.jpg",
+      "sizes": "512x512",
+      "type": "image/jpeg"
+    }
+  ]
+}

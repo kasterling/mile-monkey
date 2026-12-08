@@ -1,0 +1,17 @@
+{
+  "name": "mile-monkey",
+  "version": "1.0.0",
+  "description": "AI-driven OTR trucking KPI dashboard, FMCSA HOS & Reefer trip planner, and interactive family road-trip map & vlog for Mile Monkey LLC (Prime Inc. Reefer Division).",
+  "type": "module",
+  "main": "server.mjs",
+  "scripts": {
+    "start": "node server.mjs",
+    "dev": "node --watch server.mjs"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  },
+  "dependencies": {
+    "leaflet": "^1.9.4"
+  }
+}
